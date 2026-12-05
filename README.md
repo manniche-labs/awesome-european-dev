@@ -56,6 +56,7 @@ European VAT handling is notoriously complex. These tools and resources help.
 ### Tools
 
 - **[receipt-scanner-core](https://github.com/manniche-labs/receipt-scanner-core)** — TypeScript schemas and Vision AI prompts for parsing DE 🇩🇪 and DK 🇩🇰 receipts with MwSt./Moms tax breakdown extraction.
+- **[TrustComponent VAT Checker](https://docs.trustcomponent.com/api/tax-validation/)** — Verify EU VAT IDs through VIES, individually or in batches, when onboarding cross-border business customers.
 
 ---
 
