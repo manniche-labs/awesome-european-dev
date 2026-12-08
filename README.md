@@ -79,6 +79,7 @@ European VAT handling is notoriously complex. These tools and resources help.
 
 - **[Stripe](https://stripe.com)** — Best-in-class DX. Supports 40+ countries, multi-currency, and automatic tax calculation.
 - **[Adyen](https://www.adyen.com)** — Enterprise-grade pan-European payment processing.
+- **[secuveri](https://secuveri.com)** — Swiss KYC and age verification API (ID and NFC chip checks, liveness, AML screening) with data stored in the EU and a free sandbox.
 
 ---
 
