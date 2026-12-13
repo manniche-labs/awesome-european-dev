@@ -111,6 +111,7 @@ European VAT handling is notoriously complex. These tools and resources help.
 - **[iubenda](https://www.iubenda.com)** — Auto-generated GDPR privacy policies and cookie banners for Danish and German sites.
 - **[Cookiebot](https://www.cookiebot.com)** — GDPR/ePrivacy compliant cookie consent management. Very popular in DK/DE.
 - **[Matomo](https://matomo.org)** — Open-source analytics. GDPR-compliant alternative to Google Analytics with EU data residency.
+- **[TrustConsent](https://www.trustcomponent.com/en/products/consent)** — EU-hosted cookie banners, website scans, script blocking and consent records for websites and agencies.
 
 ### Apache Security
 
