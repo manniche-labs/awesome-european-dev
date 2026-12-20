@@ -44,6 +44,7 @@ European VAT handling is notoriously complex. These tools and resources help.
 ### Libraries
 
 - **[vatstack](https://vatstack.com)** — VAT validation and rate API for 100+ countries. Supports EU VAT, UK VAT, and live verification.
+- **[VAT Number API](https://vatnumberapi.com)** — Live EU VAT number validation against VIES with JSON output, plus UK, Swiss, Norwegian and Australian checksum checks. Free tier, paid Pro plan. Disclosure: maintained by the submitter.
 
 ### Reference
 
