@@ -154,6 +154,7 @@ European VAT handling is notoriously complex. These tools and resources help.
 
 ## 🛠️ Developer Tools
 
+- **[Altworthy](https://altworthy.com/european-alternatives)** — Compare European alternatives to Big Tech services, including cloud hosting and analytics, by company location, ownership and price.
 - **[Antigravity IDE](https://antigravity.google)** — AI-powered coding assistant with multi-step agentic capabilities.
 - **[CodeRabbit](https://coderabbit.ai)** — AI-powered code review. Integrates directly with GitHub PRs.
 - **[Vercel](https://vercel.com)** — Best deployment platform for Next.js. Instant previews, Edge Functions.
