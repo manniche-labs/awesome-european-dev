@@ -108,6 +108,7 @@ European VAT handling is notoriously complex. These tools and resources help.
 
 ### GDPR Compliance
 
+- **[Consentoak](https://consentoak.com/)** — Estonian cookie consent service with tracker blocking, cookie scanning, Google Consent Mode v2 and a banner in eight European languages.
 - **[iubenda](https://www.iubenda.com)** — Auto-generated GDPR privacy policies and cookie banners for Danish and German sites.
 - **[Cookiebot](https://www.cookiebot.com)** — GDPR/ePrivacy compliant cookie consent management. Very popular in DK/DE.
 - **[Matomo](https://matomo.org)** — Open-source analytics. GDPR-compliant alternative to Google Analytics with EU data residency.
